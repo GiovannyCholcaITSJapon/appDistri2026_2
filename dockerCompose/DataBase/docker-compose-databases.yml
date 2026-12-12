@@ -12,7 +12,7 @@ services:
     - 33061:33060
     networks:
     - net-app-distri
-  service-sql:
+  service-sqlserver:
     image: mcr.microsoft.com/mssql/server:2019-GA-ubuntu-16.04
     container_name: database-sql
     restart: no
@@ -20,7 +20,7 @@ services:
     - 1434:1433
     environment:
     - ACCEPT_EULA=Y
-    - SA_PASSWORD=adminAppDist2024#
+    - SA_PASSWORD=adminAppDist2027#
     networks:
     - net-app-distri
   service-postgres:
